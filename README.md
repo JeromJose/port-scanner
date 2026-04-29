@@ -16,3 +16,8 @@ A multi-threaded port scanner built using Python to identify open ports on a tar
 ## How to Run
 ```bash
 python port_scanner.py
+
+## Example Output
+
+[OPEN] Port 22  
+[OPEN] Port 80
